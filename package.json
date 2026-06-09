@@ -1,0 +1,23 @@
+{
+  "name": "unltd-brain",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.1",
+    "dotenv": "^16.4.5",
+    "googleapis": "^173.0.0",
+    "groq-sdk": "latest",
+    "node-telegram-bot-api": "^0.66.0",
+    "pdf-parse": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "@types/node-telegram-bot-api": "^0.64.6",
+    "typescript": "^5.3.3"
+  }
+}
